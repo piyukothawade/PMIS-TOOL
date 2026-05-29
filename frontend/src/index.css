@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+/* =========================
+   🎨 PMIS DESIGN SYSTEM
+   ========================= */
+
+:root {
+  --primary: #4F46E5;
+  --secondary: #06B6D4;
+  --bg: #F9FAFB;
+  --card: #FFFFFF;
+
+  --text-primary: #111827;
+  --text-secondary: #6B7280;
+
+  --success: #22C55E;
+  --danger: #EF4444;
+}
+
+/* =========================
+   🌐 GLOBAL STYLES
+   ========================= */
+
+body {
+  background-color: var(--bg);
+  color: var(--text-primary);
+  font-family: sans-serif;
+}
+
+/* =========================
+   🧱 COMPONENT SYSTEM
+   ========================= */
+
+.btn {
+  @apply px-4 py-2 rounded-lg font-medium transition;
+}
+
+.btn-primary {
+  background-color: var(--primary);
+  color: white;
+}
+
+.btn-secondary {
+  background-color: var(--secondary);
+  color: white;
+}
+
+.input {
+  @apply w-full px-3 py-2 rounded-lg border outline-none transition;
+  border-color: #e5e7eb;
+}
+
+.card {
+  background-color: var(--card);
+  @apply rounded-xl shadow-sm p-4 border;
+}
